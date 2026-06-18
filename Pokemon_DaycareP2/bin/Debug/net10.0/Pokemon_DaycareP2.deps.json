@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Pokemon_DaycareP2/1.0.0": {
+        "runtime": {
+          "Pokemon_DaycareP2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Pokemon_DaycareP2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\bin\Debug\net10.0\Pokemon_DaycareP2.exe
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\bin\Debug\net10.0\Pokemon_DaycareP2.deps.json
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\bin\Debug\net10.0\Pokemon_DaycareP2.runtimeconfig.json
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\bin\Debug\net10.0\Pokemon_DaycareP2.dll
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\bin\Debug\net10.0\Pokemon_DaycareP2.pdb
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\obj\Debug\net10.0\Pokemon_DaycareP2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\obj\Debug\net10.0\Pokemon_DaycareP2.AssemblyInfoInputs.cache
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\obj\Debug\net10.0\Pokemon_DaycareP2.AssemblyInfo.cs
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\obj\Debug\net10.0\Pokemon_DaycareP2.csproj.CoreCompileInputs.cache
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\obj\Debug\net10.0\Pokemon_DaycareP2.dll
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\obj\Debug\net10.0\refint\Pokemon_DaycareP2.dll
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\obj\Debug\net10.0\Pokemon_DaycareP2.pdb
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\obj\Debug\net10.0\Pokemon_DaycareP2.genruntimeconfig.cache
+C:\Users\shado\Documents\Projects2\My CSharp Projects\Pokemon_DaycareP2\Pokemon_DaycareP2\Pokemon_DayCareP2\obj\Debug\net10.0\ref\Pokemon_DaycareP2.dll
